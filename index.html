@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Big Carrot Company | Coming soon</title>
+<meta name="description" content="Big Carrot Company is coming soon. Something big is growing.">
+<link rel="canonical" href="https://bigcarrotcompany.com/">
+<meta name="theme-color" content="#ff7a1a">
+<meta property="og:site_name" content="Big Carrot Company">
+<meta property="og:title" content="Big Carrot Company | Coming soon">
+<meta property="og:description" content="Something big is growing. Big Carrot Company is coming soon.">
+<meta property="og:url" content="https://bigcarrotcompany.com/">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Rubik:wght@600;800;900&display=swap">
+<style>
+  :root {
+    --orange: #ff7a1a;
+    --orange-deep: #e85d04;
+    --green: #3fa34d;
+    --green-deep: #2b7a37;
+    --cream: #fff6ea;
+    --soil: #5b3a29;
+    --ink: #3a2318;
+    --muted: #7a5a48;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background:
+      radial-gradient(circle at 50% 30%, #fff 0%, rgba(255,255,255,0) 55%),
+      var(--cream);
+    color: var(--ink);
+    font-family: "Fredoka", system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 18px;
+    line-height: 1.5;
+    overflow-x: hidden;
+  }
+  main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 48px 24px 32px;
+  }
+  .card {
+    text-align: center;
+    max-width: 640px;
+    width: 100%;
+  }
+  .carrot {
+    width: min(150px, 38vw);
+    height: auto;
+    display: block;
+    margin: 0 auto 28px;
+    animation: pop 900ms cubic-bezier(.2,1.4,.4,1) both;
+  }
+  .leaves { transform-origin: 60px 58px; animation: sway 3.2s ease-in-out infinite; }
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #fff;
+    border: 2px solid #ffd9b8;
+    color: var(--orange-deep);
+    font-weight: 600;
+    font-size: 15px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    padding: 6px 16px;
+    border-radius: 999px;
+    margin-bottom: 20px;
+  }
+  .eyebrow .dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: var(--green);
+    box-shadow: 0 0 0 0 rgba(63,163,77,.6);
+    animation: pulse 2s infinite;
+  }
+  h1 {
+    font-family: "Rubik", "Fredoka", sans-serif;
+    font-weight: 900;
+    font-size: clamp(40px, 8vw, 72px);
+    line-height: 1.02;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+  h1 .hl { color: var(--orange); display: block; }
+  .lead {
+    margin: 22px auto 0;
+    max-width: 30em;
+    color: var(--muted);
+    font-size: clamp(17px, 2.4vw, 20px);
+  }
+  .brand {
+    margin-top: 36px;
+    font-family: "Rubik", sans-serif;
+    font-weight: 800;
+    font-size: 20px;
+    color: var(--ink);
+    letter-spacing: .01em;
+  }
+  .brand span { color: var(--orange); }
+  .ground {
+    height: 56px;
+    background:
+      radial-gradient(circle at 10% 0, var(--green) 0 14px, transparent 15px) 0 0 / 46px 16px repeat-x,
+      linear-gradient(var(--soil), #4a2f21);
+    position: relative;
+  }
+  footer {
+    background: #4a2f21;
+    color: #f3d9c6;
+    text-align: center;
+    font-size: 14px;
+    padding: 0 16px 18px;
+  }
+  @keyframes sway {
+    0%, 100% { transform: rotate(-4deg); }
+    50% { transform: rotate(4deg); }
+  }
+  @keyframes pop {
+    from { transform: translateY(30px) scale(.85); opacity: 0; }
+    to { transform: none; opacity: 1; }
+  }
+  @keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(63,163,77,.6); }
+    70% { box-shadow: 0 0 0 10px rgba(63,163,77,0); }
+    100% { box-shadow: 0 0 0 0 rgba(63,163,77,0); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .leaves, .carrot, .eyebrow .dot { animation: none; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <svg class="carrot" viewBox="0 0 120 200" role="img" aria-label="A big carrot">
+      <g class="leaves">
+        <path d="M60 60 C40 40 30 20 38 6 C50 16 58 36 60 60Z" fill="#3fa34d"/>
+        <path d="M60 60 C80 40 90 20 82 6 C70 16 62 36 60 60Z" fill="#3fa34d"/>
+        <path d="M60 62 C56 36 58 14 60 2 C62 14 64 36 60 62Z" fill="#2b7a37"/>
+      </g>
+      <path d="M28 66 C28 56 92 56 92 66 C92 110 72 170 60 196 C48 170 28 110 28 66Z" fill="#ff7a1a"/>
+      <path d="M60 58 C76 58 92 60 92 66 C92 110 72 170 60 196 C66 160 74 110 74 70 C74 62 68 58 60 58Z" fill="#e85d04" opacity=".55"/>
+      <g stroke="#c74c00" stroke-width="3" stroke-linecap="round" opacity=".55">
+        <path d="M36 86 h14"/><path d="M66 102 h16"/><path d="M42 124 h12"/><path d="M64 146 h10"/><path d="M52 168 h8"/>
+      </g>
+    </svg>
+    <span class="eyebrow"><span class="dot" aria-hidden="true"></span> Coming soon</span>
+    <h1>Something big<span class="hl">is growing.</span></h1>
+    <p class="lead">We&rsquo;re busy getting things ready. Check back soon to see what we&rsquo;ve been planting.</p>
+    <p class="brand">Big <span>Carrot</span> Company</p>
+  </div>
+</main>
+<div class="ground" aria-hidden="true"></div>
+<footer>&copy; 2026 Big Carrot Company. All rights reserved.</footer>
+</body>
+</html>
