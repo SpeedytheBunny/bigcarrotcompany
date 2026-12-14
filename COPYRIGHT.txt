@@ -1,0 +1,12 @@
+Big Carrot Company
+Copyright (c) 2026 Big Carrot Company. All rights reserved.
+
+Everything in this repository and on bigcarrotcompany.com is protected by
+copyright, including:
+  - the website code, text and design
+  - the characters Speedy the Bunny, Sunshine the Bunny, StarLor and RoboTron,
+    and their names, logos, artwork, 3D models and animation
+  - all games, series, movies, music, sound effects and merchandise designs
+
+No part of this may be copied, used, taken, modified, shared, published, sold
+or used in any other project without written permission from the owner.
